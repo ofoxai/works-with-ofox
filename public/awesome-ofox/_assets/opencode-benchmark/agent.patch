@@ -1,0 +1,24 @@
+diff --git a/src/humanize/filesize.py b/src/humanize/filesize.py
+index 13e5edd..fb68529 100644
+--- a/src/humanize/filesize.py
++++ b/src/humanize/filesize.py
+@@ -95,5 +95,17 @@ def naturalsize(
+         return f"{int(bytes_)}B" if gnu else f"{int(bytes_)} Bytes"
+ 
+     exp = int(min(log(abs_bytes, base), len(suffix)))
+-    ret: str = format % (bytes_ / (base**exp)) + suffix[exp - 1]
+-    return ret
++    ret: str = format % (bytes_ / (base**exp))
++
++    # If the formatted mantissa rounds up to the base (e.g. "1000.0 kB"),
++    # advance to the next unit when one is available.
++    if exp < len(suffix):
++        try:
++            rounds_up = abs(float(ret)) >= base
++        except ValueError:
++            rounds_up = False
++        if rounds_up:
++            exp += 1
++            ret = format % (bytes_ / (base**exp))
++
++    return ret + suffix[exp - 1]
