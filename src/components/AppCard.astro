@@ -12,10 +12,10 @@ const desc = describe(app, locale);
   {isNewApp && <span class="new-badge">NEW</span>}
   <div class="card-head">
     <img class="card-logo" src={`/awesome-ofox/logos/${app.slug}.png`} alt={`${app.name} logo`} width="44" height="44" loading="lazy" />
-    <h3 class="card-name">
+    <h2 class="card-name">
       {app.name}
       {app.openSource && <span class="oss-badge"><span aria-hidden="true">⭐</span> OSS</span>}
-    </h3>
+    </h2>
   </div>
   <div class="card-desc">{desc}</div>
   <div class="card-tags">
