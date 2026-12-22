@@ -1,0 +1,117 @@
+---
+import type { App } from '../lib/apps';
+import Benchmark from '../content/opencode-benchmark.ru.md';
+
+interface Props { app: App; }
+const { app } = Astro.props;
+const docs = 'https://ofox.ai/ru/docs/integrations/opencode/';
+const model = 'https://ofox.ai/ru/models/ofox/deepseek-v4.1-flash';
+const walletGuide = 'https://ofox.ai/ru/blog/kak-popolnit-balans-ofox-v-rublyah/';
+const wallet = 'https://app.ofox.ai/manage/wallet';
+const activity = 'https://app.ofox.ai/analytics/activity';
+---
+
+<main class="detail ru-opencode">
+  <a class="back" href="/ru/awesome-ofox">← К списку инструментов</a>
+  <section class="d-card">
+    <div class="entry-title">
+      <img src="/awesome-ofox/logos/opencode.png" width="42" height="42" alt="" />
+      <h1>OpenCode с Ofox</h1>
+    </div>
+    <p>Подключите ключ Ofox к OpenCode в терминале или десктопном приложении. Начните с DeepSeek V4.1 Flash и проверьте результат на своей задаче.</p>
+    <div class="d-buttons">
+      <a class="d-btn d-btn-primary" href={docs}>Настроить OpenCode</a>
+      <a class="d-btn d-btn-secondary" href={app.url}>Открыть OpenCode</a>
+      {app.openSource && <a class="d-btn d-btn-secondary" href={app.openSource}>GitHub</a>}
+    </div>
+  </section>
+
+  <section class="d-card benchmark-overview" aria-labelledby="benchmark-overview">
+    <div>
+      <h2 id="benchmark-overview">Сколько стоит исправить баг</h2>
+      <p>На одном реальном дефекте в humanize мы измерили путь от первого запроса до успешного теста. В разборе есть патч, тесты и списания по каждому запросу.</p>
+      <div class="d-buttons">
+        <a class="d-btn d-btn-secondary" href="#benchmark">Посмотреть разбор</a>
+        <a class="d-btn d-btn-secondary" href={model}>Тарифы модели</a>
+      </div>
+    </div>
+    <dl class="benchmark-metrics">
+      <div><dt>До успешного теста</dt><dd>≈ 34 с</dd></div>
+      <div><dt>Запросов до теста</dt><dd>6</dd></div>
+      <div><dt>Списано до теста</dt><dd>0,00371841 USD</dd></div>
+      <div><dt>Вся сессия</dt><dd>0,00468984 USD</dd></div>
+    </dl>
+  </section>
+
+  <section class="d-card">
+    <h2>Первый запуск</h2>
+    <ol>
+      <li>Создайте <a href="https://app.ofox.ai/manage/api-keys">ключ API</a> в выбранной команде Ofox.</li>
+      <li>Выполните <code>/connect</code>, выберите Ofox и вставьте ключ. Через <code>/models</code> выберите <code>ofox/deepseek-v4.1-flash</code>. Порядок действий для вашей версии описан в <a href={docs}>руководстве по настройке</a>.</li>
+      <li>После запуска откройте <a href={activity}>Активность</a> в той же команде. Сверьте модель, статус запроса и стоимость.</li>
+    </ol>
+  </section>
+
+  <section class="d-card" id="wallet">
+    <h2>Пополнение и расходы на API</h2>
+    <p>Если в кошельке доступна оплата через российские банки, после выбора региона проверьте доступные способы, например российскую карту, СБП, SberPay, Т-Банк или ЮMoney. Сумма пополнения указана в USD, а точную сумму платежа в RUB показывает Payssion перед подтверждением. Проверьте итог и комиссию для выбранного способа.</p>
+    <p>В проверке СБП от 18 декабря 2026 г. кошелёк показал 20 USD к зачислению и эквивалент 21,28 USD к оплате. Это пример до подтверждения заказа. Для своего платежа проверьте сумму на экране Payssion.</p>
+    <p>Статус платежа и номер заказа смотрите в разделе «Заказы» в <a href={wallet}>кошельке</a>. Стоимость запросов модели смотрите отдельно в <a href={activity}>Активности</a>.</p>
+    <div class="d-buttons">
+      <a class="d-btn d-btn-secondary" href={walletGuide}>Как пополнить баланс в рублях</a>
+      <a class="d-btn d-btn-secondary" href={wallet}>Открыть кошелёк</a>
+    </div>
+  </section>
+
+  <section class="d-card benchmark-copy" id="benchmark" aria-labelledby="benchmark-title">
+    <h2 id="benchmark-title">Разбор одного исправления в OpenCode с DeepSeek V4.1 Flash</h2>
+    <Benchmark />
+  </section>
+</main>
+
+<style>
+  /* The approved RU entry uses the homepage ash palette and a single orange CTA. */
+  .ru-opencode {
+    --background: #f4f4f4;
+    --foreground: #1f1f1f;
+    --muted: #4a4a4a;
+    --border: rgb(0 0 0 / 10%);
+    --accent-active: #ca3e00;
+    color: var(--foreground);
+  }
+  .ru-opencode :is(h1, h2) { letter-spacing: -.025em; }
+  .ru-opencode h1 { font-size: clamp(1.8rem, 5vw, 2.6rem); line-height: 1.15; margin: 0; }
+  .entry-title { display: flex; align-items: center; gap: .875rem; margin-bottom: .75rem; }
+  .entry-title img { border-radius: .5rem; flex: none; }
+  .ru-opencode .d-card { border: 1px solid var(--border); border-radius: .625rem; background: #fff; }
+  .ru-opencode .d-btn { min-height: 44px; border-radius: .5rem; box-shadow: none; }
+  .ru-opencode .d-btn-primary { background: var(--accent-active); color: white; }
+  .ru-opencode .d-btn-primary:hover { background: var(--foreground); }
+  .ru-opencode :is(a, summary):focus-visible { outline: 2px solid var(--accent-active); outline-offset: 3px; }
+  .ru-opencode :is(p, li) a,
+  .benchmark-copy :global(a) { color: var(--accent-active); text-underline-offset: .2em; }
+  .ru-opencode :is(p, li) { overflow-wrap: break-word; }
+  .benchmark-overview { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 1.5rem; }
+  .benchmark-metrics { margin: 0; color: var(--muted); font-size: .875rem; }
+  .benchmark-metrics div { display: flex; justify-content: space-between; gap: .5rem; padding: .625rem 0; border-bottom: 1px solid var(--border); }
+  .benchmark-metrics dd { margin: 0; text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; color: var(--foreground); }
+  .benchmark-copy { scroll-margin-top: 6rem; }
+  .benchmark-copy :global(table) { display: block; max-width: 100%; overflow-x: auto; border-collapse: collapse; margin: 1rem 0; font-variant-numeric: tabular-nums; }
+  .benchmark-copy :global(:is(th, td)) { text-align: left; padding: .5rem; border-bottom: 1px solid var(--border); white-space: nowrap; }
+  .benchmark-copy :global(pre) { overflow: auto; max-width: 100%; padding: .875rem; border-radius: .5rem; background: var(--background); }
+  .benchmark-copy :global(h2:not(:first-child)) { margin-top: 1.5rem; }
+  @media (max-width: 640px) {
+    .ru-opencode .d-card { padding: 1.25rem; }
+    .benchmark-overview { grid-template-columns: minmax(0, 1fr); gap: .625rem; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .ru-opencode .d-btn { transition: none; }
+  }
+</style>
+
+<style is:global>
+  @media (max-width: 420px) {
+    body:has(.ru-opencode) .header-inner { flex-wrap: wrap; row-gap: .5rem; }
+    body:has(.ru-opencode) .header-actions { flex: 1 1 100%; justify-content: space-between; }
+  }
+</style>

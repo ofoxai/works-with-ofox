@@ -1,4 +1,5 @@
 ---
+import RuOpenCode from './RuOpenCode.astro';
 import type { App } from '../lib/apps';
 import { describe } from '../lib/apps';
 import { t, tagLabel, wallPath, period } from '../lib/i18n';
@@ -6,6 +7,7 @@ import { t, tagLabel, wallPath, period } from '../lib/i18n';
 interface Props { app: App; locale: string; }
 const { app, locale } = Astro.props;
 const name = app.name;
+const useRuOpenCode = locale === 'ru' && app.slug === 'opencode';
 const fill = (k: string) => t(locale, k).replace(/\{app\}/g, name);
 const dot = period(locale);
 // CJK scripts don't use inter-word spaces — drop the template-injected space there.
@@ -20,6 +22,7 @@ const suf = (k: string) => { const v = t(locale, k); return v ? sp + v : ''; };
 const isGitHub = !!app.openSource && /:\/\/(www\.)?github\.com\//i.test(app.openSource);
 const sourceLabel = isGitHub ? 'GitHub' : t(locale, 'source');
 ---
+{useRuOpenCode ? <RuOpenCode {app} /> : (
 <div class="detail">
   <a class="back" href={wallPath(locale)}>{t(locale, 'back')}</a>
 
@@ -74,3 +77,4 @@ const sourceLabel = isGitHub ? 'GitHub' : t(locale, 'source');
     )}
   </div>
 </div>
+)}
