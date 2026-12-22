@@ -3,6 +3,14 @@ category: "powered-by"
 description:
   en: "A local dashboard to manage AI coding agent skills across multiple agents. Auto-scan, one-click sync, visual dashboard — keep your AI toolbox in perfect shape. Supports Claude Code, Cursor, Cline, Codex, Windsurf, and more."
   zh: "跨 AI 编程助手统一技能管理桌面端。自动扫描、一键同步、可视化仪表盘——让你的 AI 工具箱始终处于最佳状态。支持 Claude Code、Cursor、Cline、Codex、Windsurf 等主流 AI 编程代理。"
+  zh-TW: "在本機管理和同步不同 AI 程式設計助理的技能。支援自動掃描及一鍵同步，適用於 Claude Code、Cursor、Cline、Codex 和 Windsurf 等工具。"
+  ja: "複数の AI コーディングエージェントのスキルをローカルで管理できます。自動検出とワンクリック同期に対応し、Claude Code、Cursor、Cline、Codex、Windsurf などで使えます。"
+  ko: "여러 AI 코딩 에이전트의 스킬을 한곳에서 관리하는 로컬 대시보드입니다. 자동 검색과 원클릭 동기화를 지원하며 Claude Code, Cursor, Cline, Codex, Windsurf 등과 함께 쓸 수 있습니다."
+  de: "Lokales Dashboard zum Verwalten von Skills für mehrere KI-Coding-Agenten. Mit automatischer Erkennung und Ein-Klick-Synchronisierung für Claude Code, Cursor, Cline, Codex, Windsurf und weitere."
+  es: "Panel local para gestionar habilidades de varios agentes de programación con IA. Detecta y sincroniza habilidades de Claude Code, Cursor, Cline, Codex y Windsurf, entre otros."
+  fr: "Tableau de bord local pour gérer les compétences de plusieurs agents de programmation IA. Détection automatique et synchronisation en un clic pour Claude Code, Cursor, Cline, Codex et Windsurf."
+  pt: "Painel local para gerenciar habilidades de vários agentes de programação com IA. Detecte e sincronize habilidades do Claude Code, Cursor, Cline, Codex e Windsurf."
+  ru: "Локальная панель для управления навыками ИИ-агентов. Автоматически находит и синхронизирует навыки Claude Code, Cursor, Cline, Codex, Windsurf и других инструментов."
 url: "https://skills-hub.dev"
 tags:
   - coding

@@ -19,6 +19,7 @@ type Dict = Record<string, string>;
 
 export const i18n: Record<string, Dict> = {
   zh: {
+    detail_title: "{app} 与 Ofox 集成",
     sub: '用 Ofox 的开发者做了哪些值得关注的应用？',
     submit_q: '想添加你的应用？', submit_link: '提交 PR', search: '搜索应用...',
     about: '关于', visit: '访问', docs: '文档', source: '源码', back: '← 返回列表',
@@ -34,6 +35,7 @@ export const i18n: Record<string, Dict> = {
     stat_apps: '应用', stat_cats: '类别', stat_oss: '开源', footer_suf: ' · 一个 Key，所有模型',
   },
   'zh-TW': {
+    detail_title: "{app} 與 Ofox 整合",
     sub: '用 Ofox 的開發者做了哪些值得關注的應用？',
     submit_q: '想新增你的應用？', submit_link: '提交 PR', search: '搜尋應用...',
     about: '關於', visit: '造訪', docs: '文件', source: '原始碼', back: '← 返回列表',
@@ -49,6 +51,7 @@ export const i18n: Record<string, Dict> = {
     stat_apps: '應用', stat_cats: '類別', stat_oss: '開源', footer_suf: ' · 一個 Key，所有模型',
   },
   en: {
+    detail_title: "{app} — Works with Ofox",
     sub: 'What are Ofox developers building that’s worth checking out?',
     submit_q: 'Want to add your app?', submit_link: 'Submit a PR', search: 'Search...',
     about: 'About', visit: 'Visit', docs: 'Docs', source: 'Source', back: '← Back',
@@ -64,6 +67,7 @@ export const i18n: Record<string, Dict> = {
     stat_apps: 'Apps', stat_cats: 'Categories', stat_oss: 'Open Source', footer_suf: ' · One key, every model',
   },
   ja: {
+    detail_title: "{app} と Ofox の連携",
     sub: 'Ofox を使う開発者が作った注目のアプリは？',
     submit_q: 'あなたのアプリを追加しますか？', submit_link: 'PR を送る', search: '検索...',
     about: '概要', visit: '開く', docs: 'ドキュメント', source: 'ソース', back: '← 戻る',
@@ -79,6 +83,7 @@ export const i18n: Record<string, Dict> = {
     stat_apps: 'アプリ', stat_cats: 'カテゴリ', stat_oss: 'オープンソース', footer_suf: ' · 1 つのキーで全モデル',
   },
   ko: {
+    detail_title: "{app}와 Ofox 연동",
     sub: 'Ofox 개발자들이 만든 주목할 만한 앱은?',
     submit_q: '앱을 추가하고 싶으신가요?', submit_link: 'PR 보내기', search: '검색...',
     about: '정보', visit: '방문', docs: '문서', source: '소스', back: '← 뒤로',
@@ -94,6 +99,7 @@ export const i18n: Record<string, Dict> = {
     stat_apps: '앱', stat_cats: '카테고리', stat_oss: '오픈소스', footer_suf: ' · 하나의 키로 모든 모델',
   },
   de: {
+    detail_title: "{app} mit Ofox nutzen",
     sub: 'Welche bemerkenswerten Apps bauen Entwickler mit Ofox?',
     submit_q: 'Möchtest du deine App hinzufügen?', submit_link: 'PR einreichen', search: 'Suchen...',
     about: 'Über', visit: 'Besuchen', docs: 'Doku', source: 'Quellcode', back: '← Zurück',
@@ -109,6 +115,7 @@ export const i18n: Record<string, Dict> = {
     stat_apps: 'Apps', stat_cats: 'Kategorien', stat_oss: 'Open Source', footer_suf: ' · Ein Key, alle Modelle',
   },
   es: {
+    detail_title: "{app} con Ofox",
     sub: '¿Qué apps destacadas están creando los desarrolladores con Ofox?',
     submit_q: '¿Quieres añadir tu app?', submit_link: 'Enviar un PR', search: 'Buscar...',
     about: 'Acerca de', visit: 'Visitar', docs: 'Docs', source: 'Código', back: '← Volver',
@@ -124,6 +131,7 @@ export const i18n: Record<string, Dict> = {
     stat_apps: 'Apps', stat_cats: 'Categorías', stat_oss: 'Código abierto', footer_suf: ' · Una Key, todos los modelos',
   },
   fr: {
+    detail_title: "Utiliser {app} avec Ofox",
     sub: 'Quelles apps remarquables les développeurs créent-ils avec Ofox ?',
     submit_q: 'Vous voulez ajouter votre app ?', submit_link: 'Soumettre une PR', search: 'Rechercher...',
     about: 'À propos', visit: 'Visiter', docs: 'Docs', source: 'Code source', back: '← Retour',
@@ -139,6 +147,7 @@ export const i18n: Record<string, Dict> = {
     stat_apps: 'Apps', stat_cats: 'Catégories', stat_oss: 'Open Source', footer_suf: ' · Une clé, tous les modèles',
   },
   pt: {
+    detail_title: "Como usar {app} com a Ofox",
     sub: 'Quais apps notáveis os desenvolvedores estão criando com a Ofox?',
     submit_q: 'Quer adicionar seu app?', submit_link: 'Enviar um PR', search: 'Buscar...',
     about: 'Sobre', visit: 'Visitar', docs: 'Docs', source: 'Código', back: '← Voltar',
@@ -154,6 +163,7 @@ export const i18n: Record<string, Dict> = {
     stat_apps: 'Apps', stat_cats: 'Categorias', stat_oss: 'Código aberto', footer_suf: ' · Uma key, todos os modelos',
   },
   ru: {
+    detail_title: "Как использовать {app} с Ofox",
     sub: 'Какие интересные приложения разработчики создают с Ofox?',
     submit_q: 'Хотите добавить своё приложение?', submit_link: 'Отправить PR', search: 'Поиск...',
     about: 'О приложении', visit: 'Открыть', docs: 'Документы', source: 'Исходники', back: '← Назад',
