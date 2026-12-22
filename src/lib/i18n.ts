@@ -222,8 +222,8 @@ export const pageTitles: Record<string, string> = {
   de: 'Works with Ofox — Apps & Tools, die mit Ofox funktionieren',
   es: 'Works with Ofox — Apps y herramientas que funcionan con Ofox',
   fr: 'Works with Ofox — Apps et outils compatibles avec Ofox',
-  pt: 'Works with Ofox — Apps e ferramentas que funcionam com a Ofox',
-  ru: 'Works with Ofox — Приложения и инструменты, работающие с Ofox',
+  pt: 'Works with Ofox — Apps e ferramentas compatíveis',
+  ru: 'Works with Ofox — Совместимые приложения и сервисы',
 };
 export function pageTitle(locale: string): string {
   return pageTitles[locale] || pageTitles.en;

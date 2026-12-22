@@ -1,0 +1,160 @@
+{
+  "en": {
+    "label": "Try it yourself",
+    "summary": "Explore Ofox integrations for coding, chat, video and browser workflows. Compare apps, read setup guides and find open-source projects.",
+    "descriptions": {
+      "moneyprinterturbo": "Make short videos with MoneyPrinterTurbo and Ofox. Generate clips with Seedance or Wan and combine them with narration, captions and music.",
+      "ofox-chat": "Compare AI models in Ofox Chat without managing separate API keys. Try the same question with different models and check their answers.",
+      "opencode": "Connect OpenCode to Ofox with /connect, choose a model and test your setup with a read-only task in the terminal, IDE or desktop app.",
+      "skills-hub": "Use Skills Hub to compare and sync local skills across Claude Code, Cursor and Codex. Check a single skill before syncing your collection."
+    },
+    "examples": {
+      "moneyprinterturbo": "Start with a short script for a three-shot product demo. Generate one clip first and check that the action matches the narration. If the timing feels rushed, shorten that line before rendering the full video.",
+      "ofox-chat": "Paste a short public release note and ask for three bullet points covering what changed, who is affected and what to do next. Give a second model the same instructions in a fresh conversation. Check each answer against the original, especially version numbers and dates.",
+      "opencode": "Ask OpenCode to locate the entry point for a command without editing any files. Check the path it returns against your project before asking it to propose a patch.",
+      "skills-hub": "Pick one skill that you use in two editors. Before syncing, compare the instructions in both copies and save any local edits you want to keep. Sync that skill first, then open the destination editor and run a familiar task. Check that the expected instructions took effect before syncing the rest.",
+      "tab-ai": "Review duplicate tabs before closing them. Two tabs with the same address can contain different drafts, so save any unfinished forms first."
+    }
+  },
+  "de": {
+    "label": "Beispiel zum Ausprobieren",
+    "summary": "Entdecke Apps für Code, Chat, Video und Browser mit Ofox. Vergleiche Funktionen und finde Anleitungen zur Einrichtung und offene Quellcodes.",
+    "descriptions": {
+      "moneyprinterturbo": "Erstelle Kurzvideos mit MoneyPrinterTurbo und Ofox. Kombiniere Clips aus Seedance oder Wan mit Sprechertext, Musik und Untertiteln.",
+      "ofox-chat": "Vergleiche Antworten verschiedener KI-Modelle in Ofox Chat. Wechsle das Modell, ohne für jeden Anbieter einen eigenen API-Schlüssel einzurichten.",
+      "opencode": "Verbinde OpenCode über /connect mit Ofox und prüfe die Einrichtung mit einer ersten Aufgabe im Terminal, in der IDE oder in der Desktop-App.",
+      "skills-hub": "Verwalte lokale Skills für Claude Code, Cursor und Codex mit Skills Hub. Vergleiche die Anweisungen vor der ersten Synchronisierung."
+    },
+    "examples": {
+      "moneyprinterturbo": "Plane für ein Produktvideo drei kurze Szenen. Erzeuge zuerst nur den ersten Clip und prüfe, ob die gezeigte Aktion zum Sprechertext passt. Kürze den Text bei Bedarf vor dem Export.",
+      "ofox-chat": "Lass eine öffentliche Versionsnotiz in drei Punkten zusammenfassen. Was hat sich geändert, wen betrifft es und was ist jetzt zu tun? Stelle dieselbe Frage in einem neuen Chat einem zweiten Modell. Vergleiche beide Antworten mit dem Original und achte besonders auf Versionsnummern und Termine.",
+      "opencode": "Bitte OpenCode, den Einstiegspunkt eines Befehls zu finden, ohne Dateien zu ändern. Prüfe den genannten Pfad im Projekt, bevor du einen Änderungsvorschlag anforderst.",
+      "skills-hub": "Wähle einen Skill aus, den du in zwei Editoren nutzt. Vergleiche die Anweisungen in beiden Kopien und sichere lokale Anpassungen vor dem Abgleich. Synchronisiere zunächst nur diesen Skill. Öffne dann den zweiten Editor und teste eine vertraute Aufgabe. Prüfe, ob der Agent die erwarteten Anweisungen befolgt, bevor du weitere Skills überträgst.",
+      "tab-ai": "Prüfe doppelte Tabs vor dem Schließen. Auch bei gleicher Adresse können unterschiedliche Entwürfe geöffnet sein. Speichere daher zuerst alle noch nicht abgeschickten Formulare."
+    }
+  },
+  "ru": {
+    "label": "Пример использования",
+    "summary": "Выберите приложение для работы с кодом, видео или чатом через Ofox. Сравните функции и откройте инструкции по подключению.",
+    "descriptions": {
+      "moneyprinterturbo": "Создавайте короткие видео в MoneyPrinterTurbo через Ofox. Добавьте к роликам Seedance или Wan озвучку, музыку и субтитры.",
+      "ofox-chat": "Сравнивайте ответы разных моделей в Ofox Chat. Переключайтесь между моделями без отдельных аккаунтов и API-ключей для каждого сервиса.",
+      "opencode": "Подключите OpenCode к Ofox командой /connect, выберите модель и проверьте подключение в терминале, редакторе или настольном приложении.",
+      "skills-hub": "Управляйте навыками Claude Code, Cursor и Codex в Skills Hub. Сравните локальные инструкции и проверьте синхронизацию на одном навыке."
+    },
+    "examples": {
+      "moneyprinterturbo": "Разбейте демонстрацию продукта на три сцены. Сначала создайте один фрагмент и проверьте, совпадает ли действие в кадре с озвучкой. Если диктор не успевает, сократите текст до сборки всего ролика.",
+      "ofox-chat": "Вставьте текст публичного объявления о выпуске новой версии. Попросите модель кратко ответить на три вопроса. Что изменилось, кого это затронет и что нужно сделать? Откройте новый чат и отправьте тот же запрос другой модели. Сверьте оба ответа с оригиналом, особенно даты и номера версий.",
+      "opencode": "Попросите OpenCode найти в проекте код, который запускает выбранную команду, без изменения файлов. Проверьте путь к файлу, прежде чем запрашивать правки.",
+      "skills-hub": "Выберите один навык, который используете в двух редакторах. Сравните инструкции в обеих копиях и сохраните локальные изменения в отдельном файле. Сначала синхронизируйте только этот навык. Откройте второй редактор и дайте агенту знакомую задачу. Убедитесь, что он следует перенесённым инструкциям. Если результат отличается, проверьте содержимое обеих копий ещё раз перед синхронизацией остальных навыков.",
+      "tab-ai": "Перед закрытием вкладок проверьте черновики. Даже если адреса двух страниц совпадают, в формах могут быть разные данные. Сохраните введённый текст заранее."
+    }
+  },
+  "es": {
+    "label": "Ejemplo práctico",
+    "summary": "Explora aplicaciones de chat, vídeo y programación compatibles con Ofox. Compara funciones y consulta las guías de configuración.",
+    "descriptions": {
+      "moneyprinterturbo": "Crea vídeos cortos con MoneyPrinterTurbo y Ofox. Combina clips de Seedance o Wan con narración, subtítulos y música.",
+      "ofox-chat": "Compara respuestas de varios modelos en Ofox Chat sin gestionar claves de API por separado. Prueba la misma pregunta en dos conversaciones.",
+      "opencode": "Conecta OpenCode a Ofox con /connect y comprueba la configuración con una tarea de solo lectura en la terminal, el IDE o la aplicación de escritorio.",
+      "skills-hub": "Gestiona habilidades de Claude Code, Cursor y Codex con Skills Hub. Compara las instrucciones locales antes de sincronizarlas entre editores."
+    },
+    "examples": {
+      "moneyprinterturbo": "Divide la demostración del producto en tres escenas. Genera la primera y comprueba que la narración coincida con la acción antes de montar el vídeo completo.",
+      "ofox-chat": "Pega las notas públicas de una versión y pide un resumen en tres puntos. ¿Qué ha cambiado, a quién afecta y qué se debe hacer? Repite la consulta con otro modelo en un chat nuevo y coteja las fechas y versiones con el original.",
+      "opencode": "Pide a OpenCode que localice el código que ejecuta un comando sin modificar archivos. Verifica la ruta en tu proyecto antes de solicitar cambios.",
+      "skills-hub": "Elige una habilidad que uses en dos editores. Compara las instrucciones de ambas copias y guarda los cambios locales que quieras conservar. Sincroniza solo esa habilidad y abre el segundo editor. Prueba una tarea conocida y comprueba que el agente siga las instrucciones antes de sincronizar las demás.",
+      "tab-ai": "Revisa las pestañas duplicadas antes de cerrarlas. Una misma dirección puede contener borradores distintos. Guarda primero los formularios pendientes."
+    }
+  },
+  "fr": {
+    "label": "Exemple pratique",
+    "summary": "Découvrez les applications de chat, de vidéo et de développement compatibles avec Ofox. Comparez leurs fonctions et consultez les guides de configuration.",
+    "descriptions": {
+      "moneyprinterturbo": "Créez des vidéos courtes avec MoneyPrinterTurbo et Ofox. Associez les séquences de Seedance ou Wan à une voix off, des sous-titres et de la musique.",
+      "ofox-chat": "Comparez les réponses de plusieurs modèles dans Ofox Chat sans gérer une clé API par fournisseur. Testez la même question dans deux conversations.",
+      "opencode": "Connectez OpenCode à Ofox avec /connect et vérifiez la configuration dans le terminal, votre IDE ou l’application de bureau.",
+      "skills-hub": "Gérez les compétences de Claude Code, Cursor et Codex avec Skills Hub. Comparez les consignes locales avant de les synchroniser entre éditeurs."
+    },
+    "examples": {
+      "moneyprinterturbo": "Découpez une démonstration en trois scènes. Générez la première et vérifiez que la voix off suit le geste à l’écran avant de monter la vidéo.",
+      "ofox-chat": "Collez les notes publiques d’une mise à jour et demandez un résumé en trois points. Quels changements, pour qui et avec quelles actions à prévoir ? Reposez la question à un autre modèle dans une nouvelle conversation. Vérifiez les dates et les versions dans le texte original.",
+      "opencode": "Demandez à OpenCode de retrouver le code qui lance une commande sans modifier les fichiers. Vérifiez le chemin proposé avant de demander une correction.",
+      "skills-hub": "Choisissez une compétence utilisée dans deux éditeurs. Comparez les consignes des deux copies et sauvegardez vos modifications locales. Synchronisez uniquement cette compétence, puis ouvrez le deuxième éditeur. Lancez une tâche familière et vérifiez que l’agent suit les consignes attendues avant de transférer les autres compétences.",
+      "tab-ai": "Avant de fermer les onglets en double, enregistrez vos brouillons. Deux formulaires à la même adresse peuvent contenir des réponses différentes."
+    }
+  },
+  "pt": {
+    "label": "Exemplo prático",
+    "summary": "Conheça apps de programação, vídeo e chat compatíveis com a Ofox. Compare recursos e consulte os guias de configuração de cada integração.",
+    "descriptions": {
+      "moneyprinterturbo": "Crie vídeos curtos com MoneyPrinterTurbo e Ofox. Combine cenas do Seedance ou Wan com narração, legendas e música.",
+      "ofox-chat": "Compare respostas de vários modelos no Ofox Chat sem gerenciar uma chave de API para cada provedor. Teste a mesma pergunta em duas conversas.",
+      "opencode": "Conecte o OpenCode à Ofox com /connect e teste a configuração no terminal, na IDE ou no aplicativo para computador.",
+      "skills-hub": "Gerencie habilidades do Claude Code, Cursor e Codex com o Skills Hub. Compare as instruções locais antes de sincronizar os editores."
+    },
+    "examples": {
+      "moneyprinterturbo": "Divida a demonstração do produto em três cenas. Gere a primeira e confira se a narração acompanha a ação antes de montar o vídeo completo.",
+      "ofox-chat": "Cole as notas públicas de uma atualização e peça um resumo em três pontos. O que mudou, quem será afetado e qual ação é necessária? Repita o pedido com outro modelo em uma nova conversa e confira as datas e versões no texto original.",
+      "opencode": "Peça ao OpenCode que localize o código que executa um comando sem editar arquivos. Confira o caminho no projeto antes de solicitar alterações.",
+      "skills-hub": "Escolha uma habilidade usada em dois editores. Compare as instruções das duas cópias e salve as alterações locais que deseja manter. Sincronize apenas essa habilidade e abra o segundo editor. Execute uma tarefa conhecida e confirme se o agente segue as instruções esperadas antes de sincronizar as demais.",
+      "tab-ai": "Revise as abas duplicadas antes de fechar. Formulários no mesmo endereço podem ter rascunhos diferentes. Salve os dados pendentes primeiro."
+    }
+  },
+  "zh": {
+    "label": "操作示例",
+    "summary": "浏览支持 Ofox 的编程、聊天、短视频和浏览器工具，按使用场景比较应用功能，查看开源项目与接入指南，了解如何配置 API 密钥并验证首次调用。",
+    "descriptions": {
+      "tab-ai": "用 Tab AI 整理 Chrome 新标签页，通过 AI 分类查找浏览记录，识别重复和闲置标签页。了解如何接入 Ofox，以及清理前如何检查未保存的表单和草稿。"
+    },
+    "examples": {
+      "moneyprinterturbo": "先把产品演示拆成三个镜头，生成第一段画面，核对旁白与动作是否同步，再决定是否需要缩短解说词。",
+      "ofox-chat": "粘贴一段公开的版本说明，请模型列出改动、受影响的用户和下一步操作。新开对话，用另一个模型处理同一段文字，对照原文检查版本号和日期。",
+      "opencode": "请 OpenCode 找出指定命令的入口文件，要求只读分析。在项目中核实返回的路径，再让它提出修改方案。",
+      "skills-hub": "选一项在两个编辑器里都用到的技能，先对比两份指令，备份需要保留的本地修改。只同步这项技能，在目标编辑器里运行一个熟悉的任务，确认代理遵循了预期指令，再同步其余技能。",
+      "tab-ai": "关闭重复标签页前，先检查页面里是否有未提交的内容。同一网址的两个表单可能保留了不同草稿。"
+    }
+  },
+  "zh-TW": {
+    "label": "操作範例",
+    "summary": "探索支援 Ofox 的程式開發、聊天、短片製作與瀏覽器工具，依使用情境比較應用程式功能，查看開源專案與串接指南，瞭解如何設定 API 金鑰並驗證首次請求。",
+    "descriptions": {
+      "tab-ai": "使用 Tab AI 整理 Chrome 新分頁，透過 AI 分類查找瀏覽紀錄，找出重複與閒置的分頁。瞭解如何串接 Ofox，以及關閉分頁前如何檢查尚未儲存的表單和草稿。"
+    },
+    "examples": {
+      "moneyprinterturbo": "將產品示範拆成三個鏡頭，先產生第一段畫面，確認旁白與動作是否同步，再決定是否縮短解說詞。",
+      "ofox-chat": "貼上一段公開的版本說明，請模型列出變更、受影響的使用者及後續操作。另開對話，讓另一個模型處理同一段文字，對照原文核對版本號與日期。",
+      "opencode": "請 OpenCode 找出指定指令的進入點，並要求只讀取檔案。確認專案中的路徑後，再請它提出修改建議。",
+      "skills-hub": "挑選一項在兩個編輯器都會用到的技能，比較兩份指令並備份要保留的本機修改。先同步這項技能，再於目標編輯器執行熟悉的工作，確認代理程式遵循預期指令後，再同步其他技能。",
+      "tab-ai": "關閉重複分頁前，先檢查尚未送出的內容。即使網址相同，兩份表單也可能保留不同的草稿。"
+    }
+  },
+  "ja": {
+    "label": "試してみる",
+    "summary": "Ofox に対応する開発ツール、チャット、動画制作アプリ、ブラウザ拡張機能を用途別に比較。各アプリの特徴や連携方法、設定ガイド、公開リポジトリを確認できます。",
+    "descriptions": {
+      "tab-ai": "Tab AI で Chrome の新しいタブから閲覧履歴を AI で分類し、重複したタブや使っていないタブを整理。Ofox との連携方法と、閉じる前に下書きを確認する手順を紹介します。"
+    },
+    "examples": {
+      "moneyprinterturbo": "製品デモを三つの場面に分け、最初の映像だけを生成します。画面の動きにナレーションが収まらない場合は、全編を作る前に原稿を短くします。",
+      "ofox-chat": "公開されたリリースノートを貼り付け、変更点、影響を受ける利用者、必要な操作の三点にまとめてもらいます。別のチャットで違うモデルにも同じ質問をし、日付やバージョン番号を原文と照合します。",
+      "opencode": "ファイルを変更せずに指定したコマンドの処理が始まる場所を探すよう OpenCode に依頼し、実際のパスを確認してから修正案を求めます。",
+      "skills-hub": "二つのエディタで使うスキルを一つ選び、両方の指示を比較して手元の変更を保存します。まずそのスキルだけを同期し、もう一方のエディタで普段の作業を試します。指示どおりに動くことを確認してから残りを同期します。",
+      "tab-ai": "同じ URL でも入力中の内容が異なる場合があります。重複したタブを閉じる前に、それぞれの下書きを保存します。"
+    }
+  },
+  "ko": {
+    "label": "활용 예시",
+    "summary": "Ofox와 연동되는 개발 도구와 채팅 앱, 동영상 제작 도구, 브라우저 확장 프로그램을 비교하세요. 앱별 주요 기능과 설정 방법, 오픈 소스 저장소를 확인할 수 있습니다.",
+    "descriptions": {
+      "tab-ai": "Tab AI로 Chrome 새 탭에서 방문 기록을 AI로 분류하고 중복 탭과 오래된 탭을 정리하세요. Ofox 연동 방법과 탭을 닫기 전에 작성 중인 내용을 확인하는 방법을 알아보세요."
+    },
+    "examples": {
+      "moneyprinterturbo": "제품 시연 영상을 세 장면으로 나누고 각 장면에 필요한 동작과 설명을 한 줄씩 적어 보세요. 첫 번째 장면만 먼저 생성한 뒤 화면의 동작과 내레이션이 맞는지 확인하세요. 설명이 장면보다 길다면 대본을 줄인 다음 나머지 장면을 만드세요.",
+      "ofox-chat": "공개된 업데이트 공지를 붙여 넣고 무엇이 달라졌는지, 누가 영향을 받는지, 어떤 조치가 필요한지 세 항목으로 정리해 달라고 요청하세요. 새 대화에서 다른 모델에 같은 글과 질문을 보내세요. 두 답변의 날짜와 버전 번호를 원문과 대조하고 각 조치가 실제로 필요한지 확인하세요. 공지에 없는 내용은 따로 표시해 두면 두 모델의 차이를 파악하기 쉽습니다.",
+      "opencode": "OpenCode에 파일을 수정하지 말고 특정 명령을 실행할 때 처음 호출되는 함수를 찾아 달라고 요청하세요. 답변에 나온 파일 경로를 프로젝트에서 직접 열고 함수 이름과 호출 순서가 일치하는지 확인한 다음 필요한 부분만 수정하도록 요청하세요.",
+      "skills-hub": "두 편집기에서 함께 사용하는 스킬을 하나 고르세요. 양쪽의 지침을 비교하고 유지해야 할 로컬 변경 사항은 별도 파일에 저장하세요. 먼저 선택한 스킬만 동기화한 뒤 다른 편집기를 열어 평소에 자주 하는 작업을 실행하세요. 에이전트가 예상한 지침을 따르는지 확인하세요. 결과가 다르다면 각 편집기에 저장된 지침을 다시 비교하고 필요한 변경 사항을 반영한 다음 나머지 스킬을 동기화하세요.",
+      "tab-ai": "여러 탭을 한꺼번에 닫기 전에 같은 주소로 열린 페이지를 하나씩 확인하세요. 주소가 같아도 각 탭의 양식에 서로 다른 초안이 남아 있을 수 있습니다. 필요한 내용을 저장한 다음 중복 탭을 정리하세요."
+    }
+  }
+}
