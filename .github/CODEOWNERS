@@ -6,10 +6,16 @@
 # maintainer (code owner) review on these paths is a tripwire against a PR that
 # sneaks in a malicious workflow / script / dependency.
 #
-# Enforced only when branch protection has "Require review from Code Owners"
-# enabled for main. apps/** is intentionally NOT listed — that is the free
-# contribution zone (still gated by the manual-approval ruleset, just not by
-# code-owner review).
+# Enforced by the main ruleset ("Require review from Code Owners"). The last
+# matching pattern wins, so keep the catch-all first.
+
+# Everything not listed below
+*                    @a20020307
+
+# Site content and pages (web owner)
+/apps/               @happymia00
+/src/                @happymia00
+/public/             @happymia00
 
 # CI / automation (workflows, this file, PR & issue templates)
 /.github/            @a20020307
