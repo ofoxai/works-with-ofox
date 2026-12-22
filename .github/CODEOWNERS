@@ -12,17 +12,17 @@
 # code-owner review).
 
 # CI / automation (workflows, this file, PR & issue templates)
-/.github/            @celeste1900 @larrykoo711
+/.github/            @a20020307
 
 # Build & validation scripts that run in CI
-/scripts/            @celeste1900 @larrykoo711
+/scripts/            @a20020307
 
 # Dependencies (npm ci runs lifecycle scripts) and build/deploy config
-/package.json        @celeste1900 @larrykoo711
-/package-lock.json   @celeste1900 @larrykoo711
-/astro.config.mjs    @celeste1900 @larrykoo711
-/vercel.json         @celeste1900 @larrykoo711
-/tsconfig.json       @celeste1900 @larrykoo711
+/package.json        @a20020307
+/package-lock.json   @a20020307
+/astro.config.mjs    @a20020307
+/vercel.json         @a20020307
+/tsconfig.json       @a20020307
 
 # Submission schema (defines what app.yaml is allowed to contain)
-/schema/             @celeste1900 @larrykoo711
+/schema/             @a20020307
