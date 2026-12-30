@@ -34,19 +34,34 @@ Get listed on [ofox.ai/awesome-ofox](https://ofox.ai/awesome-ofox) — real back
 
 ## Contents
 
-- [Ofox Chat](#ofox-chat)
+- [MoneyPrinterTurbo](#moneyprinterturbo)
+- [opencode](#opencode)
 - [Skills Hub](#skills-hub)
 - [Tab AI](#tab-ai)
 
 ## Apps
 
-### [Ofox Chat](https://chat.ofox.ai)
+### [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo)
 
-<img src="./apps/ofox-chat/logo.png" alt="Ofox Chat logo" width="64" height="64">
+<img src="./apps/moneyprinterturbo/logo.png" alt="MoneyPrinterTurbo logo" width="64" height="64">
 
-Ofox&#39;s official AI chat. Use a wide range of leading models from one place and switch between them freely as you chat — no juggling separate accounts or keys. Built on Ofox&#39;s unified gateway, so model routing, load balancing and automatic failover are handled for you: one account, every model.
+All-in-one AI short video generator: give it a topic and it writes the script, sources footage, adds voiceover, subtitles and music, then renders an HD video. Built-in Ofox video source generates fresh clips with Seedance, Wan and more — one API key.
 
-`chat` `productivity`
+`creative` [![Open Source](https://img.shields.io/badge/Open%20Source-green)](https://github.com/harry0703/MoneyPrinterTurbo)
+
+[Documentation](https://ofox.ai/zh/docs/integrations/moneyprinterturbo)
+
+---
+
+### [opencode](https://opencode.ai)
+
+<img src="./apps/opencode/logo.png" alt="opencode logo" width="64" height="64">
+
+The open-source AI coding agent for the terminal, IDE and desktop. Ofox is built into its models.dev provider catalog — run /connect, pick Ofox and paste your API key to code with GPT, Claude, Gemini, DeepSeek and more.
+
+`coding` [![Open Source](https://img.shields.io/badge/Open%20Source-green)](https://github.com/anomalyco/opencode)
+
+[Documentation](https://ofox.ai/zh/docs/integrations/opencode)
 
 ---
 

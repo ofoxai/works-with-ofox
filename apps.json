@@ -1,28 +1,51 @@
 [
   {
-    "slug": "ofox-chat",
-    "name": "Ofox Chat",
-    "category": "powered-by",
+    "slug": "moneyprinterturbo",
+    "name": "MoneyPrinterTurbo",
+    "category": "integration",
     "description": {
-      "en": "Ofox's official AI chat. Use a wide range of leading models from one place and switch between them freely as you chat — no juggling separate accounts or keys. Built on Ofox's unified gateway, so model routing, load balancing and automatic failover are handled for you: one account, every model.",
-      "zh": "Ofox 官方 AI 对话产品。在一处即可使用众多主流模型,对话中随时自由切换,无需在多个账户和密钥间周旋。基于 Ofox 统一网关构建,模型路由、负载均衡与自动故障转移皆已内置:一个账户,畅享所有模型。",
-      "zh-TW": "Ofox 官方 AI 對話產品。在一處即可使用眾多主流模型,對話中隨時自由切換,無需在多個帳戶與密鑰間周旋。基於 Ofox 統一閘道構建,模型路由、負載平衡與自動故障轉移皆已內建:一個帳戶,暢享所有模型。",
-      "ja": "Ofox 公式の AI チャット。多数の主要モデルを一つの場所で使い、会話中に自由に切り替えられます。複数のアカウントやキーを使い分ける必要はありません。Ofox の統合ゲートウェイ上に構築され、モデルのルーティング・負荷分散・自動フェイルオーバーを内蔵。アカウント一つであらゆるモデルを。",
-      "ko": "Ofox 공식 AI 채팅. 다양한 주요 모델을 한곳에서 사용하고 대화 중 자유롭게 전환하세요. 여러 계정과 키를 번갈아 쓸 필요가 없습니다. Ofox 통합 게이트웨이 기반으로 모델 라우팅·부하 분산·자동 페일오버를 기본 제공합니다. 계정 하나로 모든 모델을.",
-      "ru": "Официальный AI-чат Ofox. Используйте множество ведущих моделей в одном месте и свободно переключайтесь между ними прямо в диалоге — без отдельных аккаунтов и ключей. Построен на едином шлюзе Ofox: маршрутизация, балансировка нагрузки и автоматическое резервирование уже встроены.",
-      "es": "El chat de IA oficial de Ofox. Usa muchos modelos líderes desde un solo lugar y cambia entre ellos libremente mientras chateas, sin cuentas ni claves separadas. Sobre la pasarela unificada de Ofox: enrutamiento, balanceo de carga y conmutación por error integrados.",
-      "fr": "Le chat IA officiel d'Ofox. Utilisez un large éventail de modèles de premier plan depuis un seul endroit et passez de l'un à l'autre librement, sans jongler avec des comptes ou des clés. Bâti sur la passerelle unifiée d'Ofox : routage, répartition de charge et bascule automatique intégrés.",
-      "de": "Der offizielle KI-Chat von Ofox. Nutze zahlreiche führende Modelle an einem Ort und wechsle jederzeit frei zwischen ihnen — ohne separate Konten oder Schlüssel. Auf dem einheitlichen Gateway von Ofox aufgebaut: Routing, Lastausgleich und automatisches Failover sind bereits integriert.",
-      "pt": "O chat de IA oficial da Ofox. Use uma ampla variedade de modelos líderes em um só lugar e alterne livremente entre eles enquanto conversa, sem gerenciar contas ou chaves separadas. Construído sobre o gateway unificado da Ofox: roteamento, balanceamento de carga e failover automático integrados."
+      "en": "All-in-one AI short video generator: give it a topic and it writes the script, sources footage, adds voiceover, subtitles and music, then renders an HD video. Built-in Ofox video source generates fresh clips with Seedance, Wan and more — one API key.",
+      "zh": "一站式 AI 短视频生成工具：只需提供主题，即可自动生成脚本、匹配素材、配音、字幕与背景音乐并合成高清短视频。内置 Ofox 素材源，一个 API Key 即可调用 Seedance、Wan 等模型文生视频。",
+      "zh-TW": "輸入主題，即可生成腳本、素材、配音、字幕及音樂，再合成高畫質短片。內建 Ofox 素材來源，可用 Seedance、Wan 等模型生成片段。",
+      "ja": "テーマを入力すると、台本、映像素材、ナレーション、字幕、音楽を用意し、HD ショート動画に仕上げます。Ofox 経由で Seedance や Wan の映像素材も生成できます。",
+      "ko": "주제를 입력하면 대본, 영상 소스, 내레이션, 자막, 음악을 준비해 HD 숏폼 영상으로 만듭니다. Ofox를 통해 Seedance와 Wan으로 새 영상 클립도 만들 수 있습니다.",
+      "de": "Aus einem Thema erstellt MoneyPrinterTurbo Skript, Bildmaterial, Sprechertext, Untertitel und Musik für ein HD-Kurzvideo. Über Ofox lassen sich neue Clips mit Seedance oder Wan erzeugen.",
+      "es": "Introduce un tema y genera un vídeo corto en HD con guion, clips, narración, subtítulos y música. La fuente de vídeo de Ofox permite crear clips con Seedance, Wan y otros modelos.",
+      "fr": "À partir d’un sujet, créez une vidéo courte en HD avec scénario, séquences, voix off, sous-titres et musique. La source vidéo Ofox génère des clips avec Seedance, Wan et d’autres modèles.",
+      "pt": "Informe um tema para gerar um vídeo curto em HD com roteiro, cenas, narração, legendas e música. A fonte de vídeo da Ofox gera clipes com Seedance, Wan e outros modelos.",
+      "ru": "Укажите тему, чтобы получить короткое HD-видео со сценарием, кадрами, озвучкой, субтитрами и музыкой. Источник видео Ofox генерирует клипы с помощью Seedance, Wan и других моделей."
     },
-    "url": "https://chat.ofox.ai",
-    "docs": null,
+    "url": "https://github.com/harry0703/MoneyPrinterTurbo",
+    "docs": "https://ofox.ai/zh/docs/integrations/moneyprinterturbo",
     "tags": [
-      "chat",
-      "productivity"
+      "creative"
     ],
-    "openSource": null,
-    "dateAdded": "2026-06-25"
+    "openSource": "https://github.com/harry0703/MoneyPrinterTurbo",
+    "dateAdded": "2026-09-23"
+  },
+  {
+    "slug": "opencode",
+    "name": "opencode",
+    "category": "integration",
+    "description": {
+      "en": "The open-source AI coding agent for the terminal, IDE and desktop. Ofox is built into its models.dev provider catalog — run /connect, pick Ofox and paste your API key to code with GPT, Claude, Gemini, DeepSeek and more.",
+      "zh": "开源 AI 编程智能体，支持终端、IDE 与桌面端。Ofox 已内置于其 models.dev 模型供应商目录——执行 /connect 选择 Ofox 并填入 API Key，即可用 GPT、Claude、Gemini、DeepSeek 等模型写代码。",
+      "zh-TW": "支援終端機、IDE 和桌面端的開源 AI 程式設計助理。執行 /connect，選擇 Ofox 並貼上 API Key，即可使用 GPT、Claude、Gemini、DeepSeek 等模型。",
+      "ja": "ターミナル、IDE、デスクトップで使えるオープンソースの AI コーディングエージェント。/connect で Ofox を選び、API キーを入力すると GPT、Claude、Gemini などを使えます。",
+      "ko": "터미널, IDE, 데스크톱에서 쓰는 오픈소스 AI 코딩 에이전트입니다. /connect에서 Ofox를 선택하고 API 키를 입력해 GPT, Claude, Gemini 등의 모델을 사용하세요.",
+      "de": "Open-Source-KI-Coding-Agent für Terminal, IDE und Desktop. Wähle über /connect den Anbieter Ofox und gib deinen API-Schlüssel ein, um mit GPT, Claude, Gemini und weiteren Modellen zu arbeiten.",
+      "es": "Agente de programación con IA de código abierto para terminal, IDE y escritorio. Usa /connect, elige Ofox e introduce tu clave API para trabajar con GPT, Claude, Gemini y otros modelos.",
+      "fr": "Agent de programmation IA open source pour terminal, IDE et bureau. Lancez /connect, choisissez Ofox et saisissez votre clé API pour utiliser GPT, Claude, Gemini et d’autres modèles.",
+      "pt": "Agente de programação com IA de código aberto para terminal, IDE e desktop. Use /connect, selecione Ofox e insira sua chave de API para programar com GPT, Claude, Gemini e outros modelos.",
+      "ru": "ИИ-агент с открытым кодом для терминала, IDE и рабочего стола. Введите /connect, выберите Ofox и укажите ключ API, чтобы использовать GPT, Claude, Gemini и другие модели."
+    },
+    "url": "https://opencode.ai",
+    "docs": "https://ofox.ai/zh/docs/integrations/opencode",
+    "tags": [
+      "coding"
+    ],
+    "openSource": "https://github.com/anomalyco/opencode",
+    "dateAdded": "2026-09-23"
   },
   {
     "slug": "skills-hub",
@@ -30,7 +53,15 @@
     "category": "powered-by",
     "description": {
       "en": "A local dashboard to manage AI coding agent skills across multiple agents. Auto-scan, one-click sync, visual dashboard — keep your AI toolbox in perfect shape. Supports Claude Code, Cursor, Cline, Codex, Windsurf, and more.",
-      "zh": "跨 AI 编程助手统一技能管理桌面端。自动扫描、一键同步、可视化仪表盘——让你的 AI 工具箱始终处于最佳状态。支持 Claude Code、Cursor、Cline、Codex、Windsurf 等主流 AI 编程代理。"
+      "zh": "跨 AI 编程助手统一技能管理桌面端。自动扫描、一键同步、可视化仪表盘——让你的 AI 工具箱始终处于最佳状态。支持 Claude Code、Cursor、Cline、Codex、Windsurf 等主流 AI 编程代理。",
+      "zh-TW": "在本機管理和同步不同 AI 程式設計助理的技能。支援自動掃描及一鍵同步，適用於 Claude Code、Cursor、Cline、Codex 和 Windsurf 等工具。",
+      "ja": "複数の AI コーディングエージェントのスキルをローカルで管理できます。自動検出とワンクリック同期に対応し、Claude Code、Cursor、Cline、Codex、Windsurf などで使えます。",
+      "ko": "여러 AI 코딩 에이전트의 스킬을 한곳에서 관리하는 로컬 대시보드입니다. 자동 검색과 원클릭 동기화를 지원하며 Claude Code, Cursor, Cline, Codex, Windsurf 등과 함께 쓸 수 있습니다.",
+      "de": "Lokales Dashboard zum Verwalten von Skills für mehrere KI-Coding-Agenten. Mit automatischer Erkennung und Ein-Klick-Synchronisierung für Claude Code, Cursor, Cline, Codex, Windsurf und weitere.",
+      "es": "Panel local para gestionar habilidades de varios agentes de programación con IA. Detecta y sincroniza habilidades de Claude Code, Cursor, Cline, Codex y Windsurf, entre otros.",
+      "fr": "Tableau de bord local pour gérer les compétences de plusieurs agents de programmation IA. Détection automatique et synchronisation en un clic pour Claude Code, Cursor, Cline, Codex et Windsurf.",
+      "pt": "Painel local para gerenciar habilidades de vários agentes de programação com IA. Detecte e sincronize habilidades do Claude Code, Cursor, Cline, Codex e Windsurf.",
+      "ru": "Локальная панель для управления навыками ИИ-агентов. Автоматически находит и синхронизирует навыки Claude Code, Cursor, Cline, Codex, Windsurf и других инструментов."
     },
     "url": "https://skills-hub.dev",
     "docs": null,
@@ -47,7 +78,15 @@
     "category": "integration",
     "description": {
       "en": "AI-powered Chrome new tab page. Automatically organizes your browsing history with AI classification, supports one-click cleanup of duplicate and idle tabs.",
-      "zh": "AI 驱动的 Chrome 新标签页管理器。自动整理浏览历史并按 AI 分类展示，支持一键清理重复和闲置标签页。"
+      "zh": "AI 驱动的 Chrome 新标签页管理器。自动整理浏览历史并按 AI 分类展示，支持一键清理重复和闲置标签页。",
+      "zh-TW": "為 Chrome 新分頁加入 AI 分類，自動整理瀏覽記錄，並一鍵關閉重複或閒置的分頁。",
+      "ja": "Chrome の新しいタブページで閲覧履歴を AI で自動分類し、重複したタブや使っていないタブをワンクリックで整理できます。",
+      "ko": "Chrome 새 탭에서 AI로 방문 기록을 자동 분류하고, 중복되거나 사용하지 않는 탭을 한 번에 정리할 수 있습니다.",
+      "de": "Chrome-Startseite für neue Tabs mit KI-gestützter Sortierung des Browserverlaufs. Doppelte und inaktive Tabs lassen sich mit einem Klick schließen.",
+      "es": "Página de nueva pestaña de Chrome que clasifica el historial con IA y permite cerrar pestañas duplicadas o inactivas con un clic.",
+      "fr": "Nouvel onglet Chrome qui classe automatiquement l’historique avec l’IA et ferme en un clic les onglets en double ou inactifs.",
+      "pt": "Página de nova guia do Chrome que organiza o histórico com IA e fecha abas duplicadas ou inativas com um clique.",
+      "ru": "Страница новой вкладки Chrome автоматически сортирует историю с помощью ИИ и позволяет закрыть дубликаты и неактивные вкладки одним кликом."
     },
     "url": "https://github.com/liuxingqitd/tab-ai",
     "docs": "https://github.com/liuxingqitd/tab-ai/blob/main/docs/ofox-integration.md",
