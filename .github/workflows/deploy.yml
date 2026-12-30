@@ -55,19 +55,30 @@ jobs:
           git config --global user.name "larrykoo711"
           git commit --allow-empty -m "chore: trigger Vercel deployment [skip ci]"
 
+      - name: Verify Vercel deployment access
+        run: |
+          for resource in "v2/user" "v9/projects/$VERCEL_PROJECT_ID?teamId=$VERCEL_ORG_ID"; do
+            status=$(curl --silent --show-error --output "$RUNNER_TEMP/vercel-check.json" --write-out '%{http_code}' \
+              -H "Authorization: Bearer $VERCEL_TOKEN" "https://api.vercel.com/$resource")
+            if [ "$status" != 200 ]; then
+              echo "::error::Vercel access check failed for ${resource%%/*} (HTTP $status, code $(jq -r '.error.code // "unknown"' "$RUNNER_TEMP/vercel-check.json"))."
+              exit 1
+            fi
+          done
+
       - name: Pull Vercel environment (production)
         if: ${{ env.VERCEL_TOKEN != '' }}
-        run: npx vercel@latest pull --yes --environment=production --token="$VERCEL_TOKEN"
+        run: npx vercel@69.7.0 pull --yes --environment=production --token="$VERCEL_TOKEN"
 
       - name: Build (Vercel, production)
         if: ${{ env.VERCEL_TOKEN != '' }}
-        run: npx vercel@latest build --prod --token="$VERCEL_TOKEN"
+        run: npx vercel@69.7.0 build --prod --token="$VERCEL_TOKEN"
 
       - name: Deploy prebuilt to production
         id: deploy
         if: ${{ env.VERCEL_TOKEN != '' }}
         run: |
-          URL=$(npx vercel@latest deploy --prebuilt --prod --token="$VERCEL_TOKEN")
+          URL=$(npx vercel@69.7.0 deploy --prebuilt --prod --token="$VERCEL_TOKEN")
           echo "url=$URL" >> "$GITHUB_OUTPUT"
           echo "Deployed to: $URL"
 
